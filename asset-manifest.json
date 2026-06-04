@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/keshe/static/css/main.5717d221.css",
+    "main.js": "/keshe/static/js/main.3743cb08.js",
+    "static/js/453.d06dd985.chunk.js": "/keshe/static/js/453.d06dd985.chunk.js",
+    "index.html": "/keshe/index.html",
+    "main.5717d221.css.map": "/keshe/static/css/main.5717d221.css.map",
+    "main.3743cb08.js.map": "/keshe/static/js/main.3743cb08.js.map",
+    "453.d06dd985.chunk.js.map": "/keshe/static/js/453.d06dd985.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5717d221.css",
+    "static/js/main.3743cb08.js"
+  ]
+}
